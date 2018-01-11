@@ -1,5 +1,7 @@
 Welcome to the ComicRackWeb wiki!
 
-Please go to [www.badaap.nl](http://www.badaap.nl/wordpress/badaap-comic-reader-integrated-with-comicrack-web-viewer/) for info about this project.
+Development of this ComicRack plugin has stopped.
 
-[Want to help?](https://github.com/jeroenwalter/ComicRackWeb/wiki/Development)
+The latest (and last) version is 1.32 for ComicRack 0.9.178.
+
+
